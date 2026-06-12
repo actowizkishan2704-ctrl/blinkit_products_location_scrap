@@ -1,0 +1,165 @@
+{
+    "ui_data": {
+        "suggestions": [
+            {
+                "title": {
+                    "text": "Moraiya",
+                    "color": {
+                        "type": "black",
+                        "tint": "900"
+                    },
+                    "font": {
+                        "size": "400",
+                        "weight": "medium"
+                    }
+                },
+                "subtitle": {
+                    "text": "Gujarat 382213, India",
+                    "color": {
+                        "type": "grey",
+                        "tint": "700"
+                    },
+                    "font": {
+                        "size": "300",
+                        "weight": "regular"
+                    }
+                },
+                "left_image": {
+                    "url": "https://cdn.grofers.com/layout-engine/v2/2025-01/address_other_icon_v4_1/light.png"
+                },
+                "meta": {
+                    "place_id": "ChIJgfO9dzuXXjkRIWIDrj70vqU",
+                    "session_token": "908176ce-e05b-4f1a-bbaf-ba40204e1b62"
+                }
+            },
+            {
+                "title": {
+                    "text": "Bhat",
+                    "color": {
+                        "type": "black",
+                        "tint": "900"
+                    },
+                    "font": {
+                        "size": "400",
+                        "weight": "medium"
+                    }
+                },
+                "subtitle": {
+                    "text": "Gujarat 382210, India",
+                    "color": {
+                        "type": "grey",
+                        "tint": "700"
+                    },
+                    "font": {
+                        "size": "300",
+                        "weight": "regular"
+                    }
+                },
+                "left_image": {
+                    "url": "https://cdn.grofers.com/layout-engine/v2/2025-01/address_other_icon_v4_1/light.png"
+                },
+                "meta": {
+                    "place_id": "ChIJs0WdxF-QXjkRXCDH3oZTo_A",
+                    "session_token": "908176ce-e05b-4f1a-bbaf-ba40204e1b62"
+                }
+            },
+            {
+                "title": {
+                    "text": "Bavla",
+                    "color": {
+                        "type": "black",
+                        "tint": "900"
+                    },
+                    "font": {
+                        "size": "400",
+                        "weight": "medium"
+                    }
+                },
+                "subtitle": {
+                    "text": "Gujarat 382220, India",
+                    "color": {
+                        "type": "grey",
+                        "tint": "700"
+                    },
+                    "font": {
+                        "size": "300",
+                        "weight": "regular"
+                    }
+                },
+                "left_image": {
+                    "url": "https://cdn.grofers.com/layout-engine/v2/2025-01/address_other_icon_v4_1/light.png"
+                },
+                "meta": {
+                    "place_id": "ChIJ0UZHw-29XjkRxOcS2g2_k8g",
+                    "session_token": "908176ce-e05b-4f1a-bbaf-ba40204e1b62"
+                }
+            },
+            {
+                "title": {
+                    "text": "Koth",
+                    "color": {
+                        "type": "black",
+                        "tint": "900"
+                    },
+                    "font": {
+                        "size": "400",
+                        "weight": "medium"
+                    }
+                },
+                "subtitle": {
+                    "text": "Gujarat 382240, India",
+                    "color": {
+                        "type": "grey",
+                        "tint": "700"
+                    },
+                    "font": {
+                        "size": "300",
+                        "weight": "regular"
+                    }
+                },
+                "left_image": {
+                    "url": "https://cdn.grofers.com/layout-engine/v2/2025-01/address_other_icon_v4_1/light.png"
+                },
+                "meta": {
+                    "place_id": "ChIJvXQ18gbEXjkRFeBTden4KIo",
+                    "session_token": "908176ce-e05b-4f1a-bbaf-ba40204e1b62"
+                }
+            },
+            {
+                "title": {
+                    "text": "382210",
+                    "color": {
+                        "type": "black",
+                        "tint": "900"
+                    },
+                    "font": {
+                        "size": "400",
+                        "weight": "medium"
+                    }
+                },
+                "subtitle": {
+                    "text": "Sarkhej Gaon Road, Sarkhej, Ahmedabad, Gujarat, India",
+                    "color": {
+                        "type": "grey",
+                        "tint": "700"
+                    },
+                    "font": {
+                        "size": "300",
+                        "weight": "regular"
+                    }
+                },
+                "left_image": {
+                    "url": "https://cdn.grofers.com/layout-engine/v2/2025-01/address_other_icon_v4_1/light.png"
+                },
+                "meta": {
+                    "place_id": "ChIJk7imML-aXjkRuJRPV_gOriw",
+                    "session_token": "908176ce-e05b-4f1a-bbaf-ba40204e1b62"
+                }
+            }
+        ]
+    },
+    "postback_query_params": {
+        "session_token": "908176ce-e05b-4f1a-bbaf-ba40204e1b62"
+    },
+    "should_persist_params_on_reset": false
+}

@@ -1,0 +1,939 @@
+{
+    "is_serviceable": true,
+    "is_available": true,
+    "poi_data": {
+        "polygons": null
+    },
+    "location_info": {
+        "sublocalities": [
+            "Sarkhej"
+        ],
+        "city": "Ahmedabad",
+        "district": "",
+        "country": "India",
+        "state": "Gujarat",
+        "postal_code": "382210",
+        "formatted_address": "382210, Sarkhej Gaon Rd, Sarkhej, Ahmedabad, Gujarat 382210, India",
+        "premises": [],
+        "street": [
+            "Sarkhej Gaon Road"
+        ],
+        "landmarks": []
+    },
+    "display_address": {
+        "title": "Sarkhej",
+        "description": "Ahmedabad, Gujarat, 382210, India",
+        "address_line": "Sarkhej, Ahmedabad, Gujarat, 382210, India"
+    },
+    "coordinate": {
+        "lat": 22.9836694,
+        "lon": 72.5020143
+    },
+    "locality": "Sarkhej",
+    "city": "Ahmedabad",
+    "alias_id": 0,
+    "ui_data": {
+        "markers": [
+            {
+                "latitude": 22.984706422404084,
+                "longitude": 72.5009675977382,
+                "should_exclude_in_zoom": false,
+                "icon": {
+                    "url": "https://cdn.grofers.com/layout-engine/v2/blinkit-studio/2025-11/POI-(1).png",
+                    "width": 14,
+                    "height": 14
+                },
+                "info_window_data": {
+                    "info_type": "default",
+                    "data": {
+                        "right_title": {
+                            "color": {
+                                "type": "black",
+                                "tint": "900"
+                            },
+                            "font": {
+                                "size": "100",
+                                "weight": "bold"
+                            },
+                            "bg_color": {
+                                "type": "white",
+                                "tint": "900"
+                            }
+                        },
+                        "click_action": {
+                            "move_to_map_coordinate": {
+                                "latitude": 22.984706422404084,
+                                "longitude": 72.5009675977382
+                            },
+                            "type": "move_to_map_coordinate"
+                        },
+                        "left_title": {
+                            "text": "Ganesh Residency",
+                            "color": {
+                                "type": "black",
+                                "tint": "900"
+                            },
+                            "font": {
+                                "size": "100",
+                                "weight": "medium"
+                            },
+                            "bg_color": {
+                                "type": "white",
+                                "tint": "900"
+                            }
+                        },
+                        "corner_radius": {
+                            "all": true,
+                            "corner_radius": 4
+                        },
+                        "border": {
+                            "width": 0.5,
+                            "colors": [
+                                {
+                                    "type": "grey",
+                                    "tint": "200"
+                                }
+                            ]
+                        },
+                        "tracking_map": {
+                            "click_map": {
+                                "event_name": "INFO_WINDOW_CLICKED"
+                            },
+                            "common_attributes": {
+                                "id": "default",
+                                "title": "Ganesh Residency"
+                            }
+                        },
+                        "media_content": {
+                            "media_type": "lottie"
+                        }
+                    }
+                },
+                "tracking": {
+                    "click_map": {
+                        "event_name": "Marker Clicked",
+                        "name": "Ganesh Residency",
+                        "post_change_latitude": 22.984706422404084,
+                        "post_change_longitude": 72.5009675977382,
+                        "type": "POI"
+                    }
+                }
+            },
+            {
+                "latitude": 22.985890956018835,
+                "longitude": 72.50084528299068,
+                "should_exclude_in_zoom": false,
+                "icon": {
+                    "url": "https://cdn.grofers.com/layout-engine/v2/blinkit-studio/2025-11/POI-(1).png",
+                    "width": 14,
+                    "height": 14
+                },
+                "info_window_data": {
+                    "info_type": "default",
+                    "data": {
+                        "right_title": {
+                            "color": {
+                                "type": "black",
+                                "tint": "900"
+                            },
+                            "font": {
+                                "size": "100",
+                                "weight": "bold"
+                            },
+                            "bg_color": {
+                                "type": "white",
+                                "tint": "900"
+                            }
+                        },
+                        "click_action": {
+                            "move_to_map_coordinate": {
+                                "latitude": 22.985890956018835,
+                                "longitude": 72.50084528299068
+                            },
+                            "type": "move_to_map_coordinate"
+                        },
+                        "left_title": {
+                            "text": "Navjeevan Hospital And Nursing Home",
+                            "color": {
+                                "type": "black",
+                                "tint": "900"
+                            },
+                            "font": {
+                                "size": "100",
+                                "weight": "medium"
+                            },
+                            "bg_color": {
+                                "type": "white",
+                                "tint": "900"
+                            }
+                        },
+                        "corner_radius": {
+                            "all": true,
+                            "corner_radius": 4
+                        },
+                        "border": {
+                            "width": 0.5,
+                            "colors": [
+                                {
+                                    "type": "grey",
+                                    "tint": "200"
+                                }
+                            ]
+                        },
+                        "tracking_map": {
+                            "click_map": {
+                                "event_name": "INFO_WINDOW_CLICKED"
+                            },
+                            "common_attributes": {
+                                "id": "default",
+                                "title": "Navjeevan Hospital And Nursing Home"
+                            }
+                        },
+                        "media_content": {
+                            "media_type": "lottie"
+                        }
+                    }
+                },
+                "tracking": {
+                    "click_map": {
+                        "event_name": "Marker Clicked",
+                        "name": "Navjeevan Hospital And Nursing Home",
+                        "post_change_latitude": 22.985890956018835,
+                        "post_change_longitude": 72.50084528299068,
+                        "type": "POI"
+                    }
+                }
+            },
+            {
+                "latitude": 22.984425412040018,
+                "longitude": 72.49889670801926,
+                "should_exclude_in_zoom": false,
+                "icon": {
+                    "url": "https://cdn.grofers.com/layout-engine/v2/blinkit-studio/2025-11/POI-(1).png",
+                    "width": 14,
+                    "height": 14
+                },
+                "info_window_data": {
+                    "info_type": "default",
+                    "data": {
+                        "right_title": {
+                            "color": {
+                                "type": "black",
+                                "tint": "900"
+                            },
+                            "font": {
+                                "size": "100",
+                                "weight": "bold"
+                            },
+                            "bg_color": {
+                                "type": "white",
+                                "tint": "900"
+                            }
+                        },
+                        "click_action": {
+                            "move_to_map_coordinate": {
+                                "latitude": 22.984425412040018,
+                                "longitude": 72.49889670801926
+                            },
+                            "type": "move_to_map_coordinate"
+                        },
+                        "left_title": {
+                            "text": "Mamata Hospital",
+                            "color": {
+                                "type": "black",
+                                "tint": "900"
+                            },
+                            "font": {
+                                "size": "100",
+                                "weight": "medium"
+                            },
+                            "bg_color": {
+                                "type": "white",
+                                "tint": "900"
+                            }
+                        },
+                        "corner_radius": {
+                            "all": true,
+                            "corner_radius": 4
+                        },
+                        "border": {
+                            "width": 0.5,
+                            "colors": [
+                                {
+                                    "type": "grey",
+                                    "tint": "200"
+                                }
+                            ]
+                        },
+                        "tracking_map": {
+                            "click_map": {
+                                "event_name": "INFO_WINDOW_CLICKED"
+                            },
+                            "common_attributes": {
+                                "id": "default",
+                                "title": "Mamata Hospital"
+                            }
+                        },
+                        "media_content": {
+                            "media_type": "lottie"
+                        }
+                    }
+                },
+                "tracking": {
+                    "click_map": {
+                        "event_name": "Marker Clicked",
+                        "name": "Mamata Hospital",
+                        "post_change_latitude": 22.984425412040018,
+                        "post_change_longitude": 72.49889670801926,
+                        "type": "POI"
+                    }
+                }
+            },
+            {
+                "latitude": 22.983928871628017,
+                "longitude": 72.49848598442107,
+                "should_exclude_in_zoom": false,
+                "icon": {
+                    "url": "https://cdn.grofers.com/layout-engine/v2/blinkit-studio/2025-11/POI-(1).png",
+                    "width": 14,
+                    "height": 14
+                },
+                "info_window_data": {
+                    "info_type": "default",
+                    "data": {
+                        "right_title": {
+                            "color": {
+                                "type": "black",
+                                "tint": "900"
+                            },
+                            "font": {
+                                "size": "100",
+                                "weight": "bold"
+                            },
+                            "bg_color": {
+                                "type": "white",
+                                "tint": "900"
+                            }
+                        },
+                        "click_action": {
+                            "move_to_map_coordinate": {
+                                "latitude": 22.983928871628017,
+                                "longitude": 72.49848598442107
+                            },
+                            "type": "move_to_map_coordinate"
+                        },
+                        "left_title": {
+                            "text": "Shrey Hospital",
+                            "color": {
+                                "type": "black",
+                                "tint": "900"
+                            },
+                            "font": {
+                                "size": "100",
+                                "weight": "medium"
+                            },
+                            "bg_color": {
+                                "type": "white",
+                                "tint": "900"
+                            }
+                        },
+                        "corner_radius": {
+                            "all": true,
+                            "corner_radius": 4
+                        },
+                        "border": {
+                            "width": 0.5,
+                            "colors": [
+                                {
+                                    "type": "grey",
+                                    "tint": "200"
+                                }
+                            ]
+                        },
+                        "tracking_map": {
+                            "click_map": {
+                                "event_name": "INFO_WINDOW_CLICKED"
+                            },
+                            "common_attributes": {
+                                "id": "default",
+                                "title": "Shrey Hospital"
+                            }
+                        },
+                        "media_content": {
+                            "media_type": "lottie"
+                        }
+                    }
+                },
+                "tracking": {
+                    "click_map": {
+                        "event_name": "Marker Clicked",
+                        "name": "Shrey Hospital",
+                        "post_change_latitude": 22.983928871628017,
+                        "post_change_longitude": 72.49848598442107,
+                        "type": "POI"
+                    }
+                }
+            },
+            {
+                "latitude": 22.983605830675522,
+                "longitude": 72.49845613184542,
+                "should_exclude_in_zoom": false,
+                "icon": {
+                    "url": "https://cdn.grofers.com/layout-engine/v2/blinkit-studio/2025-11/POI-(1).png",
+                    "width": 14,
+                    "height": 14
+                },
+                "info_window_data": {
+                    "info_type": "default",
+                    "data": {
+                        "right_title": {
+                            "color": {
+                                "type": "black",
+                                "tint": "900"
+                            },
+                            "font": {
+                                "size": "100",
+                                "weight": "bold"
+                            },
+                            "bg_color": {
+                                "type": "white",
+                                "tint": "900"
+                            }
+                        },
+                        "click_action": {
+                            "move_to_map_coordinate": {
+                                "latitude": 22.983605830675522,
+                                "longitude": 72.49845613184542
+                            },
+                            "type": "move_to_map_coordinate"
+                        },
+                        "left_title": {
+                            "text": "Shrey General Hospital",
+                            "color": {
+                                "type": "black",
+                                "tint": "900"
+                            },
+                            "font": {
+                                "size": "100",
+                                "weight": "medium"
+                            },
+                            "bg_color": {
+                                "type": "white",
+                                "tint": "900"
+                            }
+                        },
+                        "corner_radius": {
+                            "all": true,
+                            "corner_radius": 4
+                        },
+                        "border": {
+                            "width": 0.5,
+                            "colors": [
+                                {
+                                    "type": "grey",
+                                    "tint": "200"
+                                }
+                            ]
+                        },
+                        "tracking_map": {
+                            "click_map": {
+                                "event_name": "INFO_WINDOW_CLICKED"
+                            },
+                            "common_attributes": {
+                                "id": "default",
+                                "title": "Shrey General Hospital"
+                            }
+                        },
+                        "media_content": {
+                            "media_type": "lottie"
+                        }
+                    }
+                },
+                "tracking": {
+                    "click_map": {
+                        "event_name": "Marker Clicked",
+                        "name": "Shrey General Hospital",
+                        "post_change_latitude": 22.983605830675522,
+                        "post_change_longitude": 72.49845613184542,
+                        "type": "POI"
+                    }
+                }
+            },
+            {
+                "latitude": 22.983554298624135,
+                "longitude": 72.50220424600431,
+                "should_exclude_in_zoom": false,
+                "icon": {
+                    "url": "https://cdn.grofers.com/layout-engine/v2/blinkit-studio/2025-11/POI-(1).png",
+                    "width": 14,
+                    "height": 14
+                },
+                "info_window_data": {
+                    "info_type": "default",
+                    "data": {
+                        "right_title": {
+                            "color": {
+                                "type": "black",
+                                "tint": "900"
+                            },
+                            "font": {
+                                "size": "100",
+                                "weight": "bold"
+                            },
+                            "bg_color": {
+                                "type": "white",
+                                "tint": "900"
+                            }
+                        },
+                        "click_action": {
+                            "move_to_map_coordinate": {
+                                "latitude": 22.983554298624135,
+                                "longitude": 72.50220424600431
+                            },
+                            "type": "move_to_map_coordinate"
+                        },
+                        "left_title": {
+                            "text": "205",
+                            "color": {
+                                "type": "black",
+                                "tint": "900"
+                            },
+                            "font": {
+                                "size": "100",
+                                "weight": "medium"
+                            },
+                            "prefix_icon": {
+                                "code": "ea93",
+                                "color": {
+                                    "type": "black",
+                                    "tint": "900"
+                                },
+                                "font_size": "100"
+                            },
+                            "bg_color": {
+                                "type": "white",
+                                "tint": "900"
+                            }
+                        },
+                        "corner_radius": {
+                            "all": true,
+                            "corner_radius": 4
+                        },
+                        "border": {
+                            "width": 0.5,
+                            "colors": [
+                                {
+                                    "type": "grey",
+                                    "tint": "200"
+                                }
+                            ]
+                        },
+                        "tracking_map": {
+                            "click_map": {
+                                "event_name": "INFO_WINDOW_CLICKED"
+                            },
+                            "common_attributes": {
+                                "id": "default",
+                                "title": "205"
+                            }
+                        },
+                        "media_content": {
+                            "media_type": "lottie"
+                        }
+                    }
+                },
+                "tracking": {
+                    "click_map": {
+                        "event_name": "Marker Clicked",
+                        "name": "205",
+                        "post_change_latitude": 22.983554298624135,
+                        "post_change_longitude": 72.50220424600431,
+                        "type": "House"
+                    }
+                }
+            },
+            {
+                "latitude": 22.983313625,
+                "longitude": 72.50208425,
+                "should_exclude_in_zoom": false,
+                "icon": {
+                    "url": "https://cdn.grofers.com/layout-engine/v2/blinkit-studio/2025-11/POI-(1).png",
+                    "width": 14,
+                    "height": 14
+                },
+                "info_window_data": {
+                    "info_type": "default",
+                    "data": {
+                        "right_title": {
+                            "color": {
+                                "type": "black",
+                                "tint": "900"
+                            },
+                            "font": {
+                                "size": "100",
+                                "weight": "bold"
+                            },
+                            "bg_color": {
+                                "type": "white",
+                                "tint": "900"
+                            }
+                        },
+                        "click_action": {
+                            "move_to_map_coordinate": {
+                                "latitude": 22.983313625,
+                                "longitude": 72.50208425
+                            },
+                            "type": "move_to_map_coordinate"
+                        },
+                        "left_title": {
+                            "text": "345",
+                            "color": {
+                                "type": "black",
+                                "tint": "900"
+                            },
+                            "font": {
+                                "size": "100",
+                                "weight": "medium"
+                            },
+                            "prefix_icon": {
+                                "code": "ea93",
+                                "color": {
+                                    "type": "black",
+                                    "tint": "900"
+                                },
+                                "font_size": "100"
+                            },
+                            "bg_color": {
+                                "type": "white",
+                                "tint": "900"
+                            }
+                        },
+                        "corner_radius": {
+                            "all": true,
+                            "corner_radius": 4
+                        },
+                        "border": {
+                            "width": 0.5,
+                            "colors": [
+                                {
+                                    "type": "grey",
+                                    "tint": "200"
+                                }
+                            ]
+                        },
+                        "tracking_map": {
+                            "click_map": {
+                                "event_name": "INFO_WINDOW_CLICKED"
+                            },
+                            "common_attributes": {
+                                "id": "default",
+                                "title": "345"
+                            }
+                        },
+                        "media_content": {
+                            "media_type": "lottie"
+                        }
+                    }
+                },
+                "tracking": {
+                    "click_map": {
+                        "event_name": "Marker Clicked",
+                        "name": "345",
+                        "post_change_latitude": 22.983313625,
+                        "post_change_longitude": 72.50208425,
+                        "type": "House"
+                    }
+                }
+            },
+            {
+                "latitude": 22.9835285130072,
+                "longitude": 72.50255599804389,
+                "should_exclude_in_zoom": false,
+                "icon": {
+                    "url": "https://cdn.grofers.com/layout-engine/v2/blinkit-studio/2025-11/POI-(1).png",
+                    "width": 14,
+                    "height": 14
+                },
+                "info_window_data": {
+                    "info_type": "default",
+                    "data": {
+                        "right_title": {
+                            "color": {
+                                "type": "black",
+                                "tint": "900"
+                            },
+                            "font": {
+                                "size": "100",
+                                "weight": "bold"
+                            },
+                            "bg_color": {
+                                "type": "white",
+                                "tint": "900"
+                            }
+                        },
+                        "click_action": {
+                            "move_to_map_coordinate": {
+                                "latitude": 22.9835285130072,
+                                "longitude": 72.50255599804389
+                            },
+                            "type": "move_to_map_coordinate"
+                        },
+                        "left_title": {
+                            "text": "A 8",
+                            "color": {
+                                "type": "black",
+                                "tint": "900"
+                            },
+                            "font": {
+                                "size": "100",
+                                "weight": "medium"
+                            },
+                            "prefix_icon": {
+                                "code": "ea93",
+                                "color": {
+                                    "type": "black",
+                                    "tint": "900"
+                                },
+                                "font_size": "100"
+                            },
+                            "bg_color": {
+                                "type": "white",
+                                "tint": "900"
+                            }
+                        },
+                        "corner_radius": {
+                            "all": true,
+                            "corner_radius": 4
+                        },
+                        "border": {
+                            "width": 0.5,
+                            "colors": [
+                                {
+                                    "type": "grey",
+                                    "tint": "200"
+                                }
+                            ]
+                        },
+                        "tracking_map": {
+                            "click_map": {
+                                "event_name": "INFO_WINDOW_CLICKED"
+                            },
+                            "common_attributes": {
+                                "id": "default",
+                                "title": "A 8"
+                            }
+                        },
+                        "media_content": {
+                            "media_type": "lottie"
+                        }
+                    }
+                },
+                "tracking": {
+                    "click_map": {
+                        "event_name": "Marker Clicked",
+                        "name": "A 8",
+                        "post_change_latitude": 22.9835285130072,
+                        "post_change_longitude": 72.50255599804389,
+                        "type": "House"
+                    }
+                }
+            },
+            {
+                "latitude": 22.98292657804687,
+                "longitude": 72.50200887114583,
+                "should_exclude_in_zoom": false,
+                "icon": {
+                    "url": "https://cdn.grofers.com/layout-engine/v2/blinkit-studio/2025-11/POI-(1).png",
+                    "width": 14,
+                    "height": 14
+                },
+                "info_window_data": {
+                    "info_type": "default",
+                    "data": {
+                        "right_title": {
+                            "color": {
+                                "type": "black",
+                                "tint": "900"
+                            },
+                            "font": {
+                                "size": "100",
+                                "weight": "bold"
+                            },
+                            "bg_color": {
+                                "type": "white",
+                                "tint": "900"
+                            }
+                        },
+                        "click_action": {
+                            "move_to_map_coordinate": {
+                                "latitude": 22.98292657804687,
+                                "longitude": 72.50200887114583
+                            },
+                            "type": "move_to_map_coordinate"
+                        },
+                        "left_title": {
+                            "text": "9999",
+                            "color": {
+                                "type": "black",
+                                "tint": "900"
+                            },
+                            "font": {
+                                "size": "100",
+                                "weight": "medium"
+                            },
+                            "prefix_icon": {
+                                "code": "ea93",
+                                "color": {
+                                    "type": "black",
+                                    "tint": "900"
+                                },
+                                "font_size": "100"
+                            },
+                            "bg_color": {
+                                "type": "white",
+                                "tint": "900"
+                            }
+                        },
+                        "corner_radius": {
+                            "all": true,
+                            "corner_radius": 4
+                        },
+                        "border": {
+                            "width": 0.5,
+                            "colors": [
+                                {
+                                    "type": "grey",
+                                    "tint": "200"
+                                }
+                            ]
+                        },
+                        "tracking_map": {
+                            "click_map": {
+                                "event_name": "INFO_WINDOW_CLICKED"
+                            },
+                            "common_attributes": {
+                                "id": "default",
+                                "title": "9999"
+                            }
+                        },
+                        "media_content": {
+                            "media_type": "lottie"
+                        }
+                    }
+                },
+                "tracking": {
+                    "click_map": {
+                        "event_name": "Marker Clicked",
+                        "name": "9999",
+                        "post_change_latitude": 22.98292657804687,
+                        "post_change_longitude": 72.50200887114583,
+                        "type": "House"
+                    }
+                }
+            },
+            {
+                "latitude": 22.9839033,
+                "longitude": 72.5011281,
+                "should_exclude_in_zoom": false,
+                "icon": {
+                    "url": "https://cdn.grofers.com/layout-engine/v2/blinkit-studio/2025-11/POI-(1).png",
+                    "width": 14,
+                    "height": 14
+                },
+                "info_window_data": {
+                    "info_type": "default",
+                    "data": {
+                        "right_title": {
+                            "color": {
+                                "type": "black",
+                                "tint": "900"
+                            },
+                            "font": {
+                                "size": "100",
+                                "weight": "bold"
+                            },
+                            "bg_color": {
+                                "type": "white",
+                                "tint": "900"
+                            }
+                        },
+                        "click_action": {
+                            "move_to_map_coordinate": {
+                                "latitude": 22.9839033,
+                                "longitude": 72.5011281
+                            },
+                            "type": "move_to_map_coordinate"
+                        },
+                        "left_title": {
+                            "text": "4",
+                            "color": {
+                                "type": "black",
+                                "tint": "900"
+                            },
+                            "font": {
+                                "size": "100",
+                                "weight": "medium"
+                            },
+                            "prefix_icon": {
+                                "code": "ea93",
+                                "color": {
+                                    "type": "black",
+                                    "tint": "900"
+                                },
+                                "font_size": "100"
+                            },
+                            "bg_color": {
+                                "type": "white",
+                                "tint": "900"
+                            }
+                        },
+                        "corner_radius": {
+                            "all": true,
+                            "corner_radius": 4
+                        },
+                        "border": {
+                            "width": 0.5,
+                            "colors": [
+                                {
+                                    "type": "grey",
+                                    "tint": "200"
+                                }
+                            ]
+                        },
+                        "tracking_map": {
+                            "click_map": {
+                                "event_name": "INFO_WINDOW_CLICKED"
+                            },
+                            "common_attributes": {
+                                "id": "default",
+                                "title": "4"
+                            }
+                        },
+                        "media_content": {
+                            "media_type": "lottie"
+                        }
+                    }
+                },
+                "tracking": {
+                    "click_map": {
+                        "event_name": "Marker Clicked",
+                        "name": "4",
+                        "post_change_latitude": 22.9839033,
+                        "post_change_longitude": 72.5011281,
+                        "type": "House"
+                    }
+                }
+            }
+        ],
+        "draggable_marker": {
+            "should_exclude_in_zoom": false
+        },
+        "top_media": {
+            "media_type": "image",
+            "image": {
+                "url": "https://cdn.grofers.com/layout-engine/v2/2026-06/FathersDayBanner.png",
+                "aspect_ratio": 2.77
+            }
+        }
+    }
+}
